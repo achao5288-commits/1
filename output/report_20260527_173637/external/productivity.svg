@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#667eea;stop-opacity:0.05"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="200" fill="#1a1a2e" rx="8"/>
+  <line x1="40" y1="130.0" x2="560" y2="130.0" stroke="#333" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <text x="35" y="134.0" text-anchor="end" fill="#666" font-size="10">25</text>
+  <line x1="40" y1="100.0" x2="560" y2="100.0" stroke="#333" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <text x="35" y="104.0" text-anchor="end" fill="#666" font-size="10">50</text>
+  <line x1="40" y1="70.0" x2="560" y2="70.0" stroke="#333" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <text x="35" y="74.0" text-anchor="end" fill="#666" font-size="10">75</text>
+  <line x1="40" y1="40.0" x2="560" y2="40.0" stroke="#333" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <text x="35" y="44.0" text-anchor="end" fill="#666" font-size="10">100</text>
+  <path d="M40.0,70.0 L560.0,64.0 L560.0,160 L40.0,160 Z" fill="url(#grad)"/>
+  <polyline points="40.0,70.0 560.0,64.0" fill="none" stroke="#667eea" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="40.0" cy="70.0" r="4" fill="#f59e0b" stroke="white" stroke-width="1.5"/>
+  <circle cx="560.0" cy="64.0" r="4" fill="#10b981" stroke="white" stroke-width="1.5"/>
+  <text x="40.0" y="192" text-anchor="middle" fill="#888" font-size="9">开始</text>
+  <text x="560.0" y="192" text-anchor="middle" fill="#888" font-size="9">结束</text>
+  <text x="300.0" y="20" text-anchor="middle" fill="white" font-size="13" font-weight="bold">生产力指数 (平均: 78/100)</text>
+</svg>
