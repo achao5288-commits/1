@@ -35,8 +35,8 @@ AI_MODE = "openai"  # 可选: "openai" | "ollama" | "zhipu"
 
 # OpenAI 兼容接口配置（支持 GPT-4o / Kimi-K2.6 / DeepSeek 等）
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "")
-OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://api.moonshot.cn/v1")
-OPENAI_MODEL = "kimi-k2.6"                  # Kimi-K2.6 多模态智能体模型
+OPENAI_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://api.siliconflow.cn/v1")
+OPENAI_MODEL = "Pro/moonshotai/Kimi-K2.6"                  # 硅基流动 Kimi-K2.6
 
 # Ollama 本地模型配置 (隐私模式)
 OLLAMA_BASE_URL = "http://localhost:11434"
